@@ -30,3 +30,9 @@ Published in [packs-v4](https://github.com/lionelnggrok-netizen/caddiebot-packs/
 - Scorecard data: yardage, par and handicap facts with their source noted in each `card.json`.
 
 No personal data and no secrets are stored here.
+
+## Kasumigaseki Country Club (2026-12-23)
+Published in [packs-v5](https://github.com/lionelnggrok-netizen/caddiebot-packs/releases/tag/packs-v5): Kasumigaseki Country Club East v1 (par 71) and West v1 (par 73), Kawagoe, Saitama, Japan, 18 holes each. Scorecards are third-party (GolfPass) and marked unverified. packs-v5 also carries the packs-v4 courses unchanged in its `index.json` (their zips stay on packs-v4).
+
+- Course geometry: (c) OpenStreetMap contributors, ODbL 1.0, aligned against the aerial photos.
+- Aerial photos and elevation: 出典：国土地理院 (Geospatial Information Authority of Japan), seamless aerial photo tiles (zoom 17) and DEM1A elevation. 国土地理院の空中写真・標高データを加工して作成 (photos resampled, rotated and cropped per hole; elevation resampled to a 20 m grid).
